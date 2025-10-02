@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Online Quiz Application</h1>
+    <p>Please enter your name:</p>
+    <input type="text" id="userName" placeholder="Your Name" />
+
+    <p>Select a subject to start the quiz</p>
+    <div class="subject-container">
+        <button onclick="startQuiz('Math')">Math</button>
+        <button onclick="startQuiz('Science')">Science</button>
+        <button onclick="startQuiz('History')">History</button>
+    </div>
+</div>
+
+<script>
+    function startQuiz(subject) {
+        const name = document.getElementById("userName").value.trim();
+        if(name === "") {
+            alert("Please enter your name before starting the quiz!");
+            return;
+        }
+        localStorage.setItem("selectedSubject", subject);
+        localStorage.setItem("userName", name);
+        window.location.href = "quiz.html";
+    }
+</script>
+</body>
+</html>

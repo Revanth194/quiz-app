@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="quiz-container" id="quizContainer">
+    <!-- Greeting -->
+    <div class="user-greeting">
+        <h2 id="userGreeting"></h2>
+    </div>
+
+    <div class="quiz-header">
+        <h2 id="question">Question text</h2>
+        <ul id="options"></ul>
+    </div>
+
+    <div class="quiz-footer">
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+        <span id="timer">Time: 30</span>
+        <button id="next-btn">Next</button>
+    </div>
+</div>
+
+<!-- Fullscreen Result Container -->
+<div class="result-container" id="resultContainer" style="display:none;">
+    <h1>🎉 Quiz Completed! 🎉</h1>
+    <h2 id="resultUserName"></h2>
+    <h2 id="resultSubject"></h2>
+    <h2 id="resultScore"></h2>
+    <button onclick="restartQuiz()">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
